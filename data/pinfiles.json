@@ -389,11 +389,11 @@
   {
     "pinNumber": "64765",
     "publisher": "그레이트북스",
-    "title": "내 친구 과학 공룡",
+    "title": "내 친구 과학공룡(2026 개정판)",
     "fname": "64765_bk.pin",
     "sizeMB": 1.1,
     "updatedAt": "2017-10-31",
-    "bookUrl": "http://saypen.com/item/bookView/1093"
+    "bookUrl": "http://saypen.com/item/bookView/2228"
   },
   {
     "pinNumber": "64775",
@@ -970,6 +970,15 @@
     "sizeMB": 0.05,
     "updatedAt": "2023-04-05",
     "bookUrl": "http://saypen.com/item/bookView/1858"
+  },
+  {
+    "pinNumber": "3146155",
+    "publisher": "글뿌리",
+    "title": "망고라이언 사회성 올림동화",
+    "fname": "3146155_bk.pin",
+    "sizeMB": 0.22,
+    "updatedAt": "2026-12-24",
+    "bookUrl": "http://saypen.com/item/bookView/2229"
   },
   {
     "pinNumber": "3146021",
@@ -6757,6 +6766,15 @@
     "sizeMB": 0.07,
     "updatedAt": "2026-10-16",
     "bookUrl": "http://saypen.com/item/bookView/2204"
+  },
+  {
+    "pinNumber": "3146159",
+    "publisher": "아람키즈",
+    "title": "삼국유사 삼국사기",
+    "fname": "3146159_bk.pin",
+    "sizeMB": 0.26,
+    "updatedAt": "2026-12-21",
+    "bookUrl": "http://saypen.com/item/bookView/2227"
   },
   {
     "pinNumber": "64239",
